@@ -220,3 +220,6 @@ __marimo__/
 .streamlit/secrets.toml
 
 *.pcap
+# Lab 1 - Task 5: conserva solo il server Python
+/lab1/task5/*
+!/lab1/task5/onion.py
